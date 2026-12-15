@@ -1,0 +1,8 @@
+{
+  "name": "Remix POSTLY",
+  "description": "POSTLY — Think It, Plan It, Post It. Mobile-first content planning, scheduling, monitoring, and analytics workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

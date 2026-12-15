@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sf: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --ocean-blue: #2E90CF;
+    --sunshine: #FFDF51;
+    --popping-pink: #FF639B;
+    --vibrant-green: #3CBF96;
+    --cherry-red: #FF4040;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sf);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior-y: none;
+  }
+}
+
+/* Main POSTLY Ocean Blue to Sunshine full-bleed linear gradient */
+.postly-gradient-bg {
+  background: linear-gradient(
+    180deg,
+    #2E90CF 0%,
+    #3BA1D8 32%,
+    #7EC5DC 56%,
+    #CFE08C 76%,
+    #FFDF51 95%,
+    #FFDF51 100%
+  );
+}
+
+/* Subtle harmonious ambient backdrop for desktop viewports */
+.postly-desktop-ambient {
+  background:
+    radial-gradient(circle at 20% 15%, rgba(255, 255, 255, 0.28) 0%, transparent 45%),
+    radial-gradient(circle at 82% 85%, rgba(255, 223, 81, 0.45) 0%, transparent 50%),
+    linear-gradient(175deg, #247BB7 0%, #4FB0DE 48%, #F4D55A 100%);
+}
+
+/* iOS 26 Crystal-Clear Liquid Glass Surface */
+.liquid-glass {
+  background: linear-gradient(
+    160deg,
+    rgba(255, 255, 255, 0.36) 0%,
+    rgba(255, 255, 255, 0.16) 55%,
+    rgba(255, 255, 255, 0.26) 100%
+  );
+  backdrop-filter: blur(20px) saturate(165%);
+  -webkit-backdrop-filter: blur(20px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.85),
+    inset 0 -1px 2px rgba(255, 255, 255, 0.22),
+    0 8px 20px rgba(17, 56, 92, 0.12);
+}
+
+.liquid-glass-subtle {
+  background: linear-gradient(
+    165deg,
+    rgba(255, 255, 255, 0.44) 0%,
+    rgba(255, 255, 255, 0.22) 60%,
+    rgba(255, 255, 255, 0.32) 100%
+  );
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.68);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.88),
+    inset 0 -1px 2px rgba(255, 255, 255, 0.28),
+    0 10px 28px rgba(20, 62, 99, 0.1);
+}
+
+.liquid-glass-pill-active {
+  background: linear-gradient(
+    160deg,
+    rgba(255, 255, 255, 0.96) 0%,
+    rgba(255, 255, 255, 0.86) 100%
+  );
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 1),
+    0 2px 8px rgba(18, 56, 92, 0.14);
+}
+
+.liquid-glass-dock {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.56) 0%,
+    rgba(255, 255, 255, 0.36) 55%,
+    rgba(255, 255, 255, 0.46) 100%
+  );
+  backdrop-filter: blur(26px) saturate(180%);
+  -webkit-backdrop-filter: blur(26px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  box-shadow:
+    inset 0 1.5px 1.5px rgba(255, 255, 255, 0.94),
+    inset 0 -1px 2px rgba(255, 255, 255, 0.35),
+    0 14px 34px rgba(112, 86, 12, 0.18);
+}
+
+.liquid-glass-dock-active {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 232, 241, 0.9) 0%,
+    rgba(255, 206, 224, 0.74) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.95),
+    0 4px 12px rgba(255, 99, 155, 0.2);
+}
+
+.liquid-glass-modal {
+  background: linear-gradient(
+    170deg,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(248, 251, 255, 0.86) 100%
+  );
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 1),
+    0 20px 50px rgba(15, 45, 80, 0.28);
+}
+
+/* Crisp thick white sticker contour for the exact POSTLY logo image */
+.postly-logo-sticker {
+  filter:
+    drop-shadow(1.5px 0 0 #ffffff)
+    drop-shadow(-1.5px 0 0 #ffffff)
+    drop-shadow(0 1.5px 0 #ffffff)
+    drop-shadow(0 -1.5px 0 #ffffff)
+    drop-shadow(1.2px 1.2px 0 #ffffff)
+    drop-shadow(-1.2px -1.2px 0 #ffffff)
+    drop-shadow(1.2px -1.2px 0 #ffffff)
+    drop-shadow(-1.2px 1.2px 0 #ffffff)
+    drop-shadow(0 4px 10px rgba(15, 48, 82, 0.2));
+}
+
+/* Hide scrollbars cleanly while preserving swipe/drag scrolling */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
